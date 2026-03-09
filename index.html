@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css" >
+    <title>Document</title>
+<style>
+*{
+padding:0 ;  
+margin:0 ;  
+font-family:sans-serif ;
+}
+body{
+background:linear-gradient(#111,#222) ;    
+height: 100vh ;
+width:100% ;
+display:flex;
+justify-content: center;
+align-items: center;
+}
+body::after{
+content:"" ;    
+width: 100% ;
+height: 100% ;
+background:red ;
+position: absolute;
+z-index: 1;
+clip-path:circle(40% at right 70% ) ;
+}
+
+.container{
+width: 80% ;
+height: 80% ;    
+background:rgba(255, 255, 255,0.1) ;
+border-radius:20px ;
+overflow: hidden;
+}
+nav{
+display:flex;
+justify-content: space-between  ;  
+align-items: center;
+width: 80% ;
+margin: auto;
+padding:20px 0 ;
+}
+nav .logo{
+color:#fff;
+text-decoration:none ;
+font-size:32px ;
+text-transform: uppercase;
+letter-spacing:3px ;
+font-weight:700 ;
+}
+nav ul li{
+display: inline-block;
+margin:0 6px ;
+}
+nav ul li a{
+color: #fff;
+text-decoration: none;
+font-size:18px;
+font-weight:500px ;
+}
+nav ul li a:hover{
+ color:blue ;   
+}
+.content{
+    display: flex ;
+    justify-content: space-between ;
+    align-items: center; 
+height: 100%;
+width:80% ;
+padding: 50px;
+margin: auto;  
+}
+.content  .text{
+ color: #fff;   
+ width: 40%;
+}
+.content .text h2{
+ font-size: 25px;   
+ text-transform: uppercase;
+ font-weight: 700;
+ letter-spacing: 2px;
+}
+.content .text p{
+ font-size: 15px; 
+ line-height: 20px;
+ margin: 10px 0 ; 
+}
+.content .image{
+ width: 40%;   
+}
+.content .image img{
+    position: absolute;
+ width:400px;   
+z-index: 1000;
+right: 10%;
+top: 50%;
+transform: translateY(-50%);
+max-width: 100%;
+max-height: 100%;
+}
+@media (min-width:950px) and (max-width:1150px){
+    .content .image img{
+ width:330px;   
+}
+
+}
+@media (max-width:950px){
+.content, nav {
+ flex-direction: column;
+ justify-content: center;
+}
+.content .image,  .content .text{
+ width: 80% ;   
+}
+  
+
+
+  }
+
+
+
+
+.mix-img{
+ mix-blend-mode:multiply;   
+}
+header{
+ margin-bottom: 50px;   
+}
+
+
+</style>
+
+</head>  
+<body>
+<div class="container" >
+<nav>
+<a class="logo" href="#" >Nike</a>
+<ul>
+<li><a href="#" >Air Forcen1 </a></li>
+<li><a href="#" > Air Max </a></li>
+<li><a href="#" >Sneakers</a></li>
+<li><a href="#" > Cortez </a></li>
+
+
+
+
+</ul>
+
+</nav>
+<div class="content">
+<div class="text">
+<h2>Nike Egypt, <br> football Shoes </h2>
+<p>Lorem, ipsum dolor sit amet consectetur
+     adipisicing elit. Voluptatem quae cum eveniet culpa repellendus minus.</p>
+</div>
+<div class="image">
+ <img src="nike.jpg" alt="Nike Shoe" class="mix-img" >   
+</div>
+</div>
+
+
+</div>
+
+
+</body>
+</html>
